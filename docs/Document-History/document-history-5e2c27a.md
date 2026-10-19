@@ -26,6 +26,24 @@ Description
 </th>
 </tr>
 <tr>
+<td valign="top">
+
+October 18, 2026
+
+</td>
+<td valign="top">
+
+![Content added](images/Icon_Information_Added_Plus_85e6f2e.png)
+
+</td>
+<td valign="top">
+
+
+
+
+</td>
+</tr>
+<tr>
 <td valign="top" rowspan="2">
 
 September 20, 2026
@@ -95,34 +113,10 @@ September 20, 2026
 
 </td>
 </tr>
-<tr>
-<td valign="top">
-
-July 19, 2026
-
-</td>
-<td valign="top">
-
-![Content changed](images/Icon_Content_Changed_Pen_efe7972.png)
-
-</td>
-<td valign="top">
-
--   [How to Create an API Instance and Service Binding for API Integration Scenarios](../Integration-Capabilities/how-to-create-an-api-instance-and-service-binding-for-api-integration-scenarios-4058064.md):
-
-    The following information was changed:
-
-    Configuration information for service bindings
-
-
-
-
-</td>
-</tr>
 </table>
 
 **Related Information**  
 
 
-[What's New for SAP Advanced Financial Closing](https://help.sap.com/viewer/4cfbc69dfae645ff83d29380ec35750c/SHIP/en-US/54a5ce2b9dd84cf08b9e29760136e6d5.html "Overview of new and changed features of SAP Advanced Financial Closing.") :arrow_upper_right:
+[Preliminary What's New for SAP Advanced Financial Closing](https://help.sap.com/viewer/4cfbc69dfae645ff83d29380ec35750c/SHIP/en-US/54a5ce2b9dd84cf08b9e29760136e6d5.html "Overview of new and changed features of SAP Advanced Financial Closing.") :arrow_upper_right:
 

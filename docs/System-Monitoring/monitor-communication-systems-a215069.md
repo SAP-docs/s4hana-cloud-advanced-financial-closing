@@ -211,7 +211,7 @@ The synchronization check follows the frequency and rules as described under [Sy
 
 ### Authentication Status
 
-For systems that use certificate-based authentication, the authentication status provides more information about the certificate used for authentication between SAP Advanced Financial Closing and the communication system. The status indicates whether everything is ok or whether the certificate is already expired. If the certificate expires without being renewed, the connection between the communication system and SAP Advanced Financial Closing is disrupted.
+For systems that use certificate-based authentication, the authentication status provides more information about the certificate used for authentication between SAP Advanced Financial Closing and the communication system. The status indicates whether everything is OK or whether the certificate is already expired. If the certificate expires without being renewed, the connection between the communication system and SAP Advanced Financial Closing is disrupted.
 
 
 
