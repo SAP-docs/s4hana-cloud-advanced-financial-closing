@@ -23,7 +23,7 @@ Manage users, user groups, and user roles through a dedicated API.
 
 ## Context
 
-Working with the Identity Provisioning service or Identity Authentication service, you can use the SCIM API to change users, user groups, user-to-group assignments, and user-to-role assignments following the SCIM standard. User role assignments are also available as an SCIM extension. Accordingly, you can perform user-to-role assignments using the SCIM API also when you work with a custom implementation instead of the Identity Provisioning service or Identity Authentication service.
+Working with the Identity Provisioning service or Identity Authentication service, you can use the SCIM \(System for Cross-domain Identity Management\) API to change users, user groups, user-to-group assignments, and user-to-role assignments following the SCIM standard. User role assignments are also available as an SCIM extension. Accordingly, you can perform user-to-role assignments using the SCIM API also when you work with a custom implementation instead of the Identity Provisioning service or Identity Authentication service.
 
 > ### Caution:  
 > If you use the SCIM API, keep in mind that certain user information is case-sensitive and has to be identical between the different sources. The following user data is affected and has to be identical:

@@ -235,7 +235,7 @@ Error
 </td>
 <td valign="top">
 
-Connection to destination failed. Check destination configuration with name "\{0\}" for communication system "\{1\}" in your SAP BTP Cockpit.
+Connection to destination failed. Check destination configuration with name "\{0\}" for communication system "\{1\}" in your SAP BTP cockpit.
 
 </td>
 <td valign="top">

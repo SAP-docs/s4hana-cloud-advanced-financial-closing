@@ -43,5 +43,5 @@ You have now installed and configured the Cloud Connector.
 
 **Parent topic:**[External Systems](external-systems-9ca3083.md "Connect to your external financial system to retrieve information about organizational units, the factory calendar, and so on.")
 
-**Previous:**[How to Create the Destination in the SAP BTP Cockpit](how-to-create-the-destination-in-the-sap-btp-cockpit-4916c1e.md "Create a destination for your external system in your SAP BTP cockpit.")
+**Previous:**[How to Set Up Certificate-Based Authentication](how-to-set-up-certificate-based-authentication-105dd8f.md "Create a destination certificate in the SAP BTP cockpit to enable certificate-based authentication for the connection between SAP Advanced Financial Closing and your external communication system.")
 

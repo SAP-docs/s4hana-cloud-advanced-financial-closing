@@ -26,9 +26,9 @@ Check the status of the certificate-based authentication and tackle any existing
 
 ## Context
 
-**Systems of type SAP S/4HANA Cloud Public Edition** can be connected to SAP Advanced Financial Closing using client certificates to authenticate.
+**Systems of type SAP S/4HANA Cloud Public Edition and external systems** can be connected to SAP Advanced Financial Closing using client certificates to authenticate.
 
-For systems that use certificate-based authentication, the authentication status provides more information about the certificate used for authentication between SAP Advanced Financial Closing and the communication system. The status indicates whether everything is ok or whether the certificate is already expired. If the certificate expires without being renewed, the connection between the communication system and SAP Advanced Financial Closing is disrupted.
+For systems that use certificate-based authentication, the authentication status provides more information about the certificate used for authentication between SAP Advanced Financial Closing and the communication system. The status indicates whether everything is ok or whether the certificate is near expiration \(that is, it expires within the next 30 days\) or already expired. If the certificate expires without being renewed, the connection between the communication system and SAP Advanced Financial Closing is disrupted.
 
 Authentication issues can mainly originate from the following sources:
 
@@ -71,6 +71,7 @@ Authentication issues can mainly originate from the following sources:
     Shows the status of the certificate used for authentication between SAP Advanced Financial Closing and the communication system. The following statuses are available:
 
     -   *OK*
+    -   *Near Expiration* \(certificate expires within the next 30 days\)
     -   *Expired*
 
 
@@ -132,7 +133,12 @@ Authentication issues can mainly originate from the following sources:
     </tr>
     </table>
     
-4.  If the status shows as *Expired*, the connection between the communication system and SAP Advanced Financial Closing is disrupted and can't currently be used. To find the source of the issue do the following:
+4.  If the status shows as *Near Expiration*, check the date under *Certificate Valid Until*. This provides you with more information about the actual date the authentication method expires.
+
+    > ### Note:  
+    > If you've opted for automatic renewal when you created the certificate, the authentication status never shows as *Near Expiration*.
+
+5.  If the status shows as *Expired*, the connection between the communication system and SAP Advanced Financial Closing is disrupted and can't currently be used. To find the source of the issue do the following:
 
     1.  You can check under *Certificate Valid Until* for the actual expiration date.
 

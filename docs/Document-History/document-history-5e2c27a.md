@@ -26,6 +26,90 @@ Description
 </th>
 </tr>
 <tr>
+<td valign="top" rowspan="3">
+
+November 15, 2026
+
+</td>
+<td valign="top">
+
+![Content added](images/Icon_Information_Added_Plus_85e6f2e.png)
+
+</td>
+<td valign="top">
+
+-   [SAP Task Center Integration for SAP Advanced Financial Closing](../Integration-Capabilities/sap-task-center-integration-for-sap-advanced-financial-closing-625bfc3.md):
+
+    The following underlying page was added:
+
+    [Customer-Managed Setup of SAP Task Center Integration](../Integration-Capabilities/customer-managed-setup-of-sap-task-center-integration-34c8eae.md)
+
+-   [SAP Task Center Integration for SAP Advanced Financial Closing](../Integration-Capabilities/sap-task-center-integration-for-sap-advanced-financial-closing-625bfc3.md):
+
+    The following underlying page was added:
+
+    [SAP-Managed Setup of SAP Task Center Integration](../Integration-Capabilities/sap-managed-setup-of-sap-task-center-integration-e32b194.md)
+
+    -   [How to Set Up the SAP Task Center Integration Using Formations](../Integration-Capabilities/how-to-set-up-the-sap-task-center-integration-using-formations-767dfae.md)
+
+
+
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+![Content changed](images/Icon_Content_Changed_Pen_efe7972.png)
+
+</td>
+<td valign="top">
+
+-   [System-Dependent Feature Availability](../Connectivity/system-dependent-feature-availability-0465d8f.md):
+
+    The following information was changed:
+
+    SP information for View Capability of Task Model Management
+
+-   [File Security](../Security/file-security-f551b8d.md):
+
+    The following information was changed:
+
+    Asynchronous malware scanning of attachments
+
+-   [Audit Log Integration](../Security/audit-log-integration-5839c73.md):
+
+    The following information was changed:
+
+    Asynchronous malware scanning of attachments
+
+
+
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+![Content moved](images/Icon_Content_Moved_Arrow_adc9bb4.png)
+
+</td>
+<td valign="top">
+
+-   [How to Set Up the SAP Task Center Integration Using the Same Subaccount](../Integration-Capabilities/how-to-set-up-the-sap-task-center-integration-using-the-same-subaccount-0ad15cd.md):
+
+    Now available under [Customer-Managed Setup of SAP Task Center Integration](../Integration-Capabilities/customer-managed-setup-of-sap-task-center-integration-34c8eae.md)
+
+-   [How to Set Up the SAP Task Center Integration Using Different Subaccounts](../Integration-Capabilities/how-to-set-up-the-sap-task-center-integration-using-different-subaccounts-98629e1.md):
+
+    Now available under [Customer-Managed Setup of SAP Task Center Integration](../Integration-Capabilities/customer-managed-setup-of-sap-task-center-integration-34c8eae.md)
+
+
+
+
+</td>
+</tr>
+<tr>
 <td valign="top">
 
 October 18, 2026
@@ -37,6 +121,24 @@ October 18, 2026
 
 </td>
 <td valign="top">
+
+-   [Overview of Actions and Means to Grant Access](../User-Management/overview-of-actions-and-means-to-grant-access-1923b89.md) and [Overview of Actions and Means to Grant Access \(for Use of Screenreaders\)](../User-Management/overview-of-actions-and-means-to-grant-access-for-use-of-screenreaders-ade4735.md):
+
+    The following information was added:
+
+    Separate entry for creation of plans for automatic task list generation.
+
+-   [Task List Creation Scope](../User-Management/task-list-creation-scope-ba4100e.md):
+
+    The following information was added:
+
+    Separate entry for creation of plans for automatic task list generation.
+
+-   [Direct User Assignment](../User-Management/direct-user-assignment-f96b217.md):
+
+    The following information was added:
+
+    Separate entry for creation of plans for automatic task list generation.
 
 
 
@@ -118,5 +220,5 @@ September 20, 2026
 **Related Information**  
 
 
-[Preliminary What's New for SAP Advanced Financial Closing](https://help.sap.com/viewer/4cfbc69dfae645ff83d29380ec35750c/SHIP/en-US/54a5ce2b9dd84cf08b9e29760136e6d5.html "Overview of new and changed features of SAP Advanced Financial Closing.") :arrow_upper_right:
+[What's New for SAP Advanced Financial Closing](https://help.sap.com/viewer/4cfbc69dfae645ff83d29380ec35750c/SHIP/en-US/54a5ce2b9dd84cf08b9e29760136e6d5.html "Overview of new and changed features of SAP Advanced Financial Closing.") :arrow_upper_right:
 

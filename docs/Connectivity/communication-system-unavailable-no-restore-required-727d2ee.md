@@ -54,5 +54,5 @@ SAP Advanced Financial Closing runs regular synchronizations with the connected 
 
 [Synchronization of Communication Systems](synchronization-of-communication-systems-a86348d.md "Get an overview of the synchronization and validation of data.")
 
-[Monitor Communication Systems](../System-Monitoring/monitor-communication-systems-a215069.md "You use the Monitor Communication Systems app to check the status of your connected communication systems and tackle any issues.")
+[Monitor Communication Systems](../System-Monitoring/monitor-communication-systems-a215069.md "You use the app to check the status of your connected communication systems and tackle any issues. Monitor Communication Systems")
 

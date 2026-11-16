@@ -14,22 +14,19 @@ SAP Task Center requires recipients of forms to be defined as global user IDs \(
 
 The default identity provider does not support global user IDs. To use these IDs, you configure a trust relationship with a custom identity provider based on SAP Cloud Identity Services - Identity Authentication as the identity provider. This is the identity provider that you also use to manage access to the SAP Task Center application.
 
-Depending on whether your SAP Advanced Financial Closing instance and SAP Task Center reside on the same subaccount or on different ones, the configuration procedure differs slightly. Find more information on the following pages:
+Depending on whether you want to set up this integration as customer-managed or as SAP-managed using formations in SAP BTP cockpit, the configuration procedure differs slightly. Find more information on the following pages:
 
 -   **[Supported Use Cases](supported-use-cases-dc59212.md "Overview of the SAP Advanced
                                                   Financial Closing use
 		cases supported by SAP Task
                                                   Center.")**  
 Overview of the SAP Advanced Financial Closing use cases supported by SAP Task Center.
--   **[How to Set Up the SAP Task Center Integration Using the Same Subaccount](how-to-set-up-the-sap-task-center-integration-using-the-same-subaccount-0ad15cd.md "You have one subaccount in which SAP Advanced
+-   **[SAP-Managed Setup of SAP Task Center Integration](sap-managed-setup-of-sap-task-center-integration-e32b194.md "Use a formation in SAP BTP cockpit to connect SAP Advanced
+                                                  Financial Closing with SAP Task
+                                                  Center.")**  
+Use a formation in SAP BTP cockpit to connect SAP Advanced Financial Closing with SAP Task Center.
+-   **[Customer-Managed Setup of SAP Task Center Integration](customer-managed-setup-of-sap-task-center-integration-34c8eae.md "Set up the integration between SAP Advanced
                                                   Financial Closing and SAP Task
-                                                  Center are set
-		up.")**  
-You have one subaccount in which SAP Advanced Financial Closing and SAP Task Center are set up.
--   **[How to Set Up the SAP Task Center Integration Using Different Subaccounts](how-to-set-up-the-sap-task-center-integration-using-different-subaccounts-98629e1.md "You have one subaccount in which SAP Advanced
-                                                  Financial Closing is set up and another
-		subaccount where SAP Task
-                                                  Center
-		is set up.")**  
-You have one subaccount in which SAP Advanced Financial Closing is set up and another subaccount where SAP Task Center is set up.
+                                                  Center by manually configuring authentication and destinations in SAP BTP cockpit.")**  
+Set up the integration between SAP Advanced Financial Closing and SAP Task Center by manually configuring authentication and destinations in SAP BTP cockpit.
 

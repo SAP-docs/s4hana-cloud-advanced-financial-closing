@@ -133,9 +133,15 @@ Create a destination for your external system in your SAP BTP cockpit.
 
 You have now created a destination for your external system.
 
+
+
+## Next Steps
+
+If you've switched from user/password-based authentication to certificate-based authentication and you've confirmed that the certificate-based communication works, it's recommended that you remove the password authentication from the technical communication user. This ensures a clean authentication setup.
+
 **Parent topic:**[External Systems](external-systems-9ca3083.md "Connect to your external financial system to retrieve information about organizational units, the factory calendar, and so on.")
 
-**Next:**[How to Install and Configure the Cloud Connector for On-Premise Systems](how-to-install-and-configure-the-cloud-connector-for-on-premise-systems-13b0b26.md "If you want to connect to an external on-premise system, you need to install and configure the Cloud Connector as additional software.")
+**Next:**[How to Set Up Certificate-Based Authentication](how-to-set-up-certificate-based-authentication-105dd8f.md "Create a destination certificate in the SAP BTP cockpit to enable certificate-based authentication for the connection between SAP Advanced Financial Closing and your external communication system.")
 
 **Previous:**[How to Connect to a External System as a Communication System](how-to-connect-to-a-external-system-as-a-communication-system-ea13039.md "Connect to your external system to retrieve information about organizational units, the factory calendar, and so on.")
 

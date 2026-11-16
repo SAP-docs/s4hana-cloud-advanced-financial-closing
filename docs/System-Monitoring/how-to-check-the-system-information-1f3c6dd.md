@@ -71,7 +71,7 @@ Additionally, you can check whether the Internet Transaction Server \(ITS\) sett
     2.  If the check isn't successful or doesn't show the expected results, check the system information and fix any issues that exist.
 
         > ### Note:  
-        > The ITS settings information shown in SAP Advanced Financial Closing is read-only. If you need to make any adjustment to the ITS settings, make them in the corresponding communication system as described in the *SAP Advanced Financial Closing Local Settings Guide* under [How to Set Up ITS Navigation for Use with a Proxy Server](https://help.sap.com/viewer/a32675ceb29149fd9be78a66704da190/SHIP/en-US/f98438f63cf745dabf78cc33a32fbc1e.html "Set up ITS navigation if you use a proxy server.") :arrow_upper_right:.
+        > The ITS settings information shown in SAP Advanced Financial Closing is read-only. If you need to make any adjustment to the ITS settings, make them in the corresponding communication system as described in the *SAP Advanced Financial Closing Local Settings Guide* under [How to Set Up ITS Navigation for Use with a Proxy Server](https://help.sap.com/viewer/a32675ceb29149fd9be78a66704da190/SHIP/en-US/f98438f63cf745dabf78cc33a32fbc1e.html "Set up Internet Transaction Server (ITS) navigation if you use a proxy server.") :arrow_upper_right:.
         > 
         > Fixing issues with the system information may require you to have additional authorizations or to contact a system administrator who has the authorization required.
 

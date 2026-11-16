@@ -10,7 +10,7 @@ SAP Cloud Identity Services - Identity Authentication is the central service for
 
 Certain future technical innovations, such as possible agentic AI use cases, require a specific infrastructure setup. For such use cases to be available to you, both your SAP Advanced Financial Closing tenant and your identity provider \(IdP\) need to base authentication on SAP Cloud Identity Services - Identity Authentication.
 
-If your current setup involves XSUAA and you want to change to SAP Cloud Identity Services - Identity Authentication for authentication, you can migrate as described below. This process consists of **two discrete migrations**:
+If your current setup involves SAP Authorization and Trust Management Service \(XSUAA\) and you want to change to SAP Cloud Identity Services - Identity Authentication for authentication, you can migrate as described below. This process consists of **two discrete migrations**:
 
 -   Migrate your SAP Advanced Financial Closing tenant to SAP Cloud Identity Services - Identity Authentication.
 
@@ -18,7 +18,7 @@ If your current setup involves XSUAA and you want to change to SAP Cloud Identit
 
 -   Migrate your identity provider to SAP Cloud Identity Services - Identity Authentication.
 
-    This migration **may be required**, but only if the initial setup of your identity provider is SAML-based and didn't use the OIDC \(OpenID Connect\) protocol.
+    This migration **may be required**, but only if the initial setup of your identity provider is SAML-based and didn't use the OpenID Connect \(OIDC\) protocol.
 
     > ### Note:  
     > In the following two cases **no migration of your identity provider** is required:

@@ -19,7 +19,7 @@ You have one subaccount in which SAP Advanced Financial Closing is set up and an
     -   *uaa* \> *clientsecret*
     -   *uaa* \> *url*
 
-    For more information, see [Connect SAP Advanced Financial Closing and SAP Task Center](https://help.sap.com/docs/task-center/sap-task-center/connect-afc-and-sap-task-center).
+    For more information, see [Connect SAP Advanced Financial Closing and SAP Task Center](https://help.sap.com/docs/task-center/sap-task-center/connect-sap-advanced-financial-closing-and-sap-task-center?version=Cloud).
 
 -   You have access to your Identity Authentication service.
 
@@ -249,7 +249,7 @@ The next step for the integration is [Connect SAP Build Process Automation and S
 
 ## Set Up Principal Propagation Between Subaccounts
 
-If your instances of SAP Advanced Financial Closing and SAP Task Center are in different subaccounts, you must forward the identity of the user from the SAP Task Center subaccount to the SAP Advanced Financial Closing subaccount. You then have access to the MyInbox view of the task that's shown in the SAP Task Center UI.
+If your instances of SAP Advanced Financial Closing and SAP Task Center are in different subaccounts, you must forward the identity of the user from the SAP Task Center subaccount to the SAP Advanced Financial Closing subaccount. You then have access to the *My Inbox* view of the task that's shown in the SAP Task Center UI.
 
 
 
@@ -279,7 +279,7 @@ If your instances of SAP Advanced Financial Closing and SAP Task Center are in d
 
 ## Resolve Users Recipients
 
-As recipients of approvals or forms, SAP Advanced Financial Closing supports global user IDs, user IDs, login names, and email addresses. The default setting is user UUIDs.
+As recipients of approvals or forms, SAP Advanced Financial Closing supports global user IDs, user IDs, login names, and email addresses. The default setting is universally unique identifiers \(UUIDs\) for users.
 
 
 

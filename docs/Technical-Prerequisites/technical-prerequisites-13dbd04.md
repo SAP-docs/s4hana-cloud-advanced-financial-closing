@@ -20,13 +20,12 @@ Before you start to use SAP Advanced Financial Closing, check the requirements a
 You need to connect SAP Advanced Financial Closing to one of these financial communication systems:
 
 -   SAP S/4HANA Cloud Public Edition
-
 -   SAP S/4HANA Cloud Private Edition
-
 -   SAP S/4HANA
-
 -   SAP ERP
-
+-   SAP Build Process Automation
+-   SAP Accounting Automation by BlackLine
+-   External financial systems
 
 For more information about system-specific requirements, see [Connectivity](../Connectivity/connectivity-200deae.md).
 
@@ -64,7 +63,7 @@ You require an identity provider to create business users and user groups. You c
 
 -   You can also use your own identity provider. For more information, see [Corporate Identity Providers](https://help.sap.com/docs/IDENTITY_AUTHENTICATION/6d6d63354d1242d185ab4830fc04feb1/19f3eca47db643b6aad448b5dc1075ad.html).
 
-    -   You'll still need SAP Cloud Identity Services - Identity Authentication connected through OIDC \(OpenID Connect\), but you can use your own identity provider as proxy provider behind it.
+    -   You'll still need SAP Cloud Identity Services - Identity Authentication connected through OpenID Connect \(OIDC\), but you can use your own identity provider as proxy provider behind it.
 
 
 

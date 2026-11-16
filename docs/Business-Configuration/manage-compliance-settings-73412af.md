@@ -6,7 +6,7 @@ You use the *Manage Compliance Settings* app to define several compliance settin
 
 
 
-With the *Manage Compliance Settings* app, you can define several compliance settings, such as anonymizing names in emails and task lists, user notification time, and whether or not SOX compliance is required.
+With the *Manage Compliance Settings* app, you can define several compliance settings, such as anonymizing names in emails and task lists, user notification time, and whether or not compliance with the Sarbanes-Oxley Act \(SOX\) is required.
 
 
 

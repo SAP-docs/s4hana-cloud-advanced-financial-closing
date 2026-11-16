@@ -144,8 +144,3 @@ If there is a status change that isn't covered by any rule, the default setting 
 
 You have now maintained settings for status changes based on task type, target status, and system type.
 
-**Related Information**  
-
-
- <?sap-ot O2O class="- topic/link " href="08309ad20e6c486da07c5071bf05d30d.xml" text="" desc="" xtrc="link:1" xtrf="file:/home/builder/src/dita-all/crl1564036446177/loio5ac9737f9c0d44818734ea620b69186e_en-US/src/content/localization/en-us/8f47d3218f1943c9a0a325e7f6b9d1a5.xml" output-class="" outputTopicFile="file:/home/builder/tp.net.sf.dita-ot/2.3/plugins/com.elovirta.dita.markdown_1.3.0/xsl/dita2markdownImpl.xsl" ?> 
-

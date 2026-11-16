@@ -164,7 +164,7 @@ You can grant access that applies to all objects within the scope, independently
     </td>
     <td valign="top">
     
-    Authorization to generate task lists and change the status of task lists. This authorization always includes *Read* authorization.
+    Authorization to generate task lists manually, create plans for automatic generation, and to change the status of task lists. This authorization always includes *Read* authorization.
     
     </td>
     </tr>

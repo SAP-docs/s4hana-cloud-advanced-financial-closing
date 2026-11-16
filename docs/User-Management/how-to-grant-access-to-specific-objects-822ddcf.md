@@ -180,7 +180,7 @@ The abstraction level between user roles and specific objects enables you to gra
     </td>
     <td valign="top">
     
-    Authorization to generate task lists and change the status of task lists. This authorization always includes *Read* authorization.
+    Authorization to generate task lists manually, create plans for automatic generation, and to change the status of task lists. This authorization always includes *Read* authorization.
     
     </td>
     </tr>

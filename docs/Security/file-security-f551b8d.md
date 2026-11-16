@@ -4,9 +4,87 @@
 
 Security measures taken with regard to uploaded files.
 
-SAP Advanced Financial Closing runs malware scans when users upload files, such as attachments or template files used to update user details or assignments. If malware is detected during an upload, the upload is rejected and an audit log about this event is written.
+SAP Advanced Financial Closing runs malware scans asynchronously when users upload attachments to task list templates, task lists, and task group templates. After upload, the attachment is scanned in the background using the SAP Malware Scanning service. For more information, see [SAP Malware Scanning Service](https://help.sap.com/docs/malware-scanning-servce?version=Cloud) and [What Is SAP Malware Scanning Service?](https://help.sap.com/docs/malware-scanning-servce/sap-malware-scanning-service/what-is-sap-malware-scanning-service?version=Cloud).
 
-SAP Advanced Financial Closing uses the SAP Malware Scanning service for malware scanning. For more information, see [SAP Malware Scanning Service](https://help.sap.com/docs/malware-scanning-servce?version=Cloud) and [What Is SAP Malware Scanning Service?](https://help.sap.com/docs/malware-scanning-servce/sap-malware-scanning-service/what-is-sap-malware-scanning-service?version=Cloud).
+Depending on the scan result, the attachment gets one of the following scan statuses:
+
+
+<table>
+<tr>
+<th valign="top">
+
+Scan Status
+
+</th>
+<th valign="top">
+
+Download Available
+
+</th>
+<th valign="top">
+
+Details
+
+</th>
+</tr>
+<tr>
+<td valign="top">
+
+*Pending*
+
+</td>
+<td valign="top">
+
+No
+
+</td>
+<td valign="top">
+
+The scan is still in progress.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+*Clean*
+
+</td>
+<td valign="top">
+
+Yes
+
+</td>
+<td valign="top">
+
+No malware was found.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+*Infected*
+
+</td>
+<td valign="top">
+
+No
+
+</td>
+<td valign="top">
+
+Malware was detected.
+
+The attachment file is deleted automatically, but the entry remains visible until the user who uploaded it deletes it.
+
+An email notification is sent to the user who uploaded the attachment, regardless of any email notification scenarios. Only the user who uploaded the attachment is notified.
+
+</td>
+</tr>
+</table>
+
+Files uploaded for user management are scanned synchronously and upload is rejected if malware is detected.
 
 
 

@@ -12,7 +12,7 @@ Create an API instance and service binding for API integration scenarios for SAP
 
 For some API integration scenarios, as the first step the integration scenario with SAP Advanced Financial Closing, you need to create an API instance and a service binding. This step is required only for the following integration scenarios:
 
--   [SCIM API for User Access Management](scim-api-for-user-access-management-3f44fda.md)
+-   [User Access Management API](user-access-management-api-3f44fda.md)
 -   [SAP Task Center Integration for SAP Advanced Financial Closing](sap-task-center-integration-for-sap-advanced-financial-closing-625bfc3.md)
 
 > ### Note:  

@@ -116,7 +116,7 @@ Authorization to edit task list templates and task lists. Additionally, authoriz
 </td>
 <td valign="top">
 
-Authorization to generate task lists and change the status of task lists. This authorization always includes *Read* authorization.
+Authorization to generate task lists manually, create plans for automatic generation, and to change the status of task lists. This authorization always includes *Read* authorization.
 
 </td>
 </tr>
@@ -496,6 +496,48 @@ Delete Task List Templates and Task Lists with Status *Not Released*
 <td valign="top">
 
 Generate Task Lists
+
+</td>
+<td valign="top">
+
+ 
+
+</td>
+<td valign="top">
+
+ 
+
+</td>
+<td valign="top">
+
+ 
+
+</td>
+<td valign="top">
+
+ 
+
+</td>
+<td valign="top">
+
+`X`
+
+</td>
+<td valign="top">
+
+ 
+
+</td>
+<td valign="top">
+
+ 
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+Create Plans for Automatic Task List Generation
 
 </td>
 <td valign="top">

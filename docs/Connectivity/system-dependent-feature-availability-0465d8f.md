@@ -149,17 +149,17 @@ View Capability of Task Model Management Directly in SAP Advanced Financial Clos
 </td>
 <td valign="top">
 
-`FPS03`
+`SP04`
 
 </td>
 <td valign="top">
 
-`SP05`
+`SP06`
 
 </td>
 <td valign="top">
 
-`SP07`
+`SP08`
 
 </td>
 <td valign="top">

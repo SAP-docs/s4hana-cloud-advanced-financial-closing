@@ -131,6 +131,11 @@ By default, the connection between SAP Advanced Financial Closing and SAP S/4HAN
 
 9.  Save your changes.
 
+    > ### Caution:  
+    > If you had previously connected your communication system to SAP Advanced Financial Closing using a user/password authentication and you're now simply **switching** to the certificate-based authentication, you also need to adjust the authentication information in the destination. You don't need to create a new destination, since you would've done that during the initial connection setup, but you need to adjust the information.
+    > 
+    > For more information, see [How to Create the Destination in the SAP BTP Cockpit](how-to-create-the-destination-in-the-sap-btp-cockpit-6e94409.md). In the table there, you'll find the information that you need to maintain for certificate-based authentication.
+
 
 
 

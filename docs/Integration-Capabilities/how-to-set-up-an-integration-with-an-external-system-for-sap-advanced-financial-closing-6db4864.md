@@ -58,7 +58,7 @@ Some of your closing activities may be performed in an external system, not usin
 
         Find the specifications and all the required information under [SAP Advanced Financial Closing Scheduling Provider Interface](https://api.sap.com/api/SSPIV1/overview) in the SAP Business Accelerator Hub.
 
-        Developing an app based on these specifications will expose a Public Rest API which allows for the integration with SAP Advanced Financial Closing.
+        Developing an app based on these specifications will expose a Public REST API which allows for the integration with SAP Advanced Financial Closing.
 
 
 

@@ -166,6 +166,12 @@ Create a destination for your SAP S/4HANA Cloud Public Edition system in your SA
 
 You have now created a destination for your SAP S/4HANA Cloud Public Edition system.
 
+
+
+## Next Steps
+
+If you've switched from user/password-based authentication to certificate-based authentication and you've confirmed that the certificate-based communication works, it's recommended that you remove the password authentication from the technical communication user. This ensures a clean authentication setup.
+
 **Parent topic:**[SAP S/4HANA Cloud Public Edition](sap-s-4hana-cloud-public-edition-60448a7.md "Connect to your financial cloud system to retrieve information about organizational units, the factory calendar, and so on.")
 
 **Next:**[How to Set Up Certificate-Based Authentication](how-to-set-up-certificate-based-authentication-d8a918e.md "Create a destination certificate in the SAP BTP cockpit to enable certificate-based authentication for the connection between SAP Advanced Financial Closing and your SAP S/4HANA Cloud Public Edition system.")

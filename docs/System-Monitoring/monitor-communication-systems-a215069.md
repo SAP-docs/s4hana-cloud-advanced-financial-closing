@@ -2,17 +2,11 @@
 
 # Monitor Communication Systems
 
-You use the *Monitor Communication Systems* app to check the status of your connected communication systems and tackle any issues.
+You use the app to check the status of your connected communication systems and tackle any issues. *Monitor Communication Systems* 
 
 
 
-To perform your financial close, you have connected one or more financial communication systems as described in the previous topics. For your financial close to work, the connection to the systems has to work and synchronization of data has to be successful. To get an overview of the current statuses of your systems, you can use the *Monitor Communication Systems* app. The app shows you an overall status for each system and provides detailed information about the source of any issues.
-
-
-
-<a name="loioa215069e4c534617acde3e03393b3168__section_yzc_lwt_ytb"/>
-
-## Key Features
+To perform your financial close, you have connected one or more financial communication systems as described in the previous topics. For your financial close to work, the connection to the systems has to work and synchronization of data has to be successful. To get an overview of the current statuses of your systems, you can use the app. The app shows you an overall status for each system and provides detailed information about the source of any issues. *Monitor Communication Systems* 
 
 
 
@@ -26,6 +20,12 @@ To perform your financial close, you have connected one or more financial commun
 
 -   Detailed error messages for specific checks and synchronization runs
 
+
+
+
+<a name="loioa215069e4c534617acde3e03393b3168__section_yzc_lwt_ytb"/>
+
+## Key Features
 
 
 
@@ -211,7 +211,7 @@ The synchronization check follows the frequency and rules as described under [Sy
 
 ### Authentication Status
 
-For systems that use certificate-based authentication, the authentication status provides more information about the certificate used for authentication between SAP Advanced Financial Closing and the communication system. The status indicates whether everything is OK or whether the certificate is already expired. If the certificate expires without being renewed, the connection between the communication system and SAP Advanced Financial Closing is disrupted.
+For systems that use certificate-based authentication, the authentication status provides more information about the certificate used for authentication between and the communication system. The status indicates whether everything is OK or whether the certificate is near expiration \(that is, it expires within the next 30 days\) or already expired. If the certificate expires without being renewed, the connection between the communication system and is disrupted. SAP Advanced Financial Closing SAP Advanced Financial Closing 
 
 
 
@@ -235,7 +235,7 @@ The scheduling queue information reflects the status of the scheduling queue of 
 
 ### Task Model Management Status
 
-For systems that can allow task model management from within SAP Advanced Financial Closing, the task model management status indicates whether any issues exist.
+For systems that can allow task model management from within , the task model management status indicates whether any issues exist. SAP Advanced Financial Closing 
 
 -   **[How to Check the System Information](how-to-check-the-system-information-1f3c6dd.md "Check that the system information available is correct.")**  
 Check that the system information available is correct.

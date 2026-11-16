@@ -75,6 +75,27 @@ Notifications can be sent for the following cases:
         <tr>
         <td valign="top">
         
+        *Certificate Near Expiration*
+        
+        </td>
+        <td valign="top">
+        
+        Users who are selected as recipients receive notifications about upcoming certificate expiration only. The certificate is used for authentication in the communication between SAP Advanced Financial Closing and the communication system. An expired certificate disrupts this connection.
+
+        A certificate is considered near expiration if it expires **within the next 30 days**.
+
+        This notification scenario is sent only for systems for which certificate-based authentication is in use.
+
+        > ### Note:  
+        > Certificate-based authentication is available for systems of type SAP S/4HANA Cloud Public Edition and external systems.
+
+
+        
+        </td>
+        </tr>
+        <tr>
+        <td valign="top">
+        
         *Connection Error*
         
         </td>

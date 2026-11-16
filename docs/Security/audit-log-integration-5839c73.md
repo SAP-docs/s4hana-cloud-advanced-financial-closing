@@ -75,12 +75,45 @@ Malware detection during file upload
 </td>
 <td valign="top">
 
+AFC: Malware detected during background attachment scan
+
+</td>
+<td valign="top">
+
+SAP Advanced Financial Closing runs malware scans asynchronously when users upload attachments to task list templates, task lists, and task group templates. After upload, the attachment is scanned in the background. The attachment is assigned a scan status: *Pending* while the scan is running, and then based on the results *Clean*, or *Infected*. During the scan downloads of this file aren't possible. If the file is found to be infected, it is deleted, but an entry of it is still visible \(no download possible\). The user receives an email notification to reupload a file.
+
+SAP Advanced Financial Closing uses the SAP Malware Scanning service for malware scanning. For more information, see [SAP Malware Scanning Service](https://help.sap.com/docs/malware-scanning-servce?version=Cloud) and [What Is SAP Malware Scanning Service?](https://help.sap.com/docs/malware-scanning-servce/sap-malware-scanning-service/what-is-sap-malware-scanning-service?version=Cloud).
+
+</td>
+<td valign="top">
+
+-   Malware scan result
+-   File name
+-   MIME type of file
+
+
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+Security event
+
+</td>
+<td valign="top">
+
+Malware detection during file upload
+
+</td>
+<td valign="top">
+
 AFC: Malware detected during file upload
 
 </td>
 <td valign="top">
 
-SAP Advanced Financial Closing runs malware scans when users upload files, such as attachments or template files used to update user details or assignments. If malware is detected during an upload, the upload is rejected and an audit log about this event is written.
+SAP Advanced Financial Closing runs malware scans when users upload files in user management to update user details or assignments. If malware is detected during an upload, the upload is rejected and an audit log about this event is written.
 
 SAP Advanced Financial Closing uses the SAP Malware Scanning service for malware scanning. For more information, see [SAP Malware Scanning Service](https://help.sap.com/docs/malware-scanning-servce?version=Cloud) and [What Is SAP Malware Scanning Service?](https://help.sap.com/docs/malware-scanning-servce/sap-malware-scanning-service/what-is-sap-malware-scanning-service?version=Cloud).
 
